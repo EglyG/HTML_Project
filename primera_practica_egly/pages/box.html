@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <h1>Modelo de cajas con div</h1>
+
+    <p>Cada rectangulo que se ve en la pagina es una caja <strong>DIV</strong>
+    el comportamiento de cada caja depende de las propiedades CSS que se le apiquen.</p>
+
+    <section>
+        <!--flujo normal-->
+        <h2>Flujo Normal div uno debajo de otro</h2>
+
+        <div class="box box1">Caja 1</div>
+        <div class="box box2">Caja 2</div>
+        <div class="box box3">Caja 3</div>
+    </section>
+
+    <!--flexbox(Agrega cajas en filas)-->
+    <section>
+        <h2>Posicionamiento con FLEXBOX</h2>
+        <div class="container-flex">
+            <div class="box-flex"> CAJA A</div>
+            <div class="box-flex"> CAJA B</div>
+            <div class="box-flex"> CAJA C</div>
+        </div>
+        
+    </section>
+
+    <!--position absoluta y relativa-->
+
+    <section>
+        <h2>Position Relative and Absolute</h2>
+
+        <div class="container-relative">
+            Caja Contenedora
+
+            <div class="box-absolute">
+                Caja Absolute
+            </div>
+
+        </div>
+
+    </section>
+    
+</body>
+</html>

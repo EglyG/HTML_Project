@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Configuración básica -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO básico -->
+    <title>Título de la página | Nombre del sitio</title>
+    <meta name="description" content="Descripción clara y breve del contenido de la página.">
+    <meta name="author" content="Nombre de la empresa o desarrollador">
+    <meta name="keywords" content="html, css, desarrollo web, ejemplo">
+
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Icono del sitio -->
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/style-end.css">
+
+    <!-- Open Graph básico -->
+    <meta property="og:title" content="Título de la página">
+    <meta property="og:description" content="Descripción para compartir en redes sociales">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/preview.jpg">
+    <meta property="og:url" content="https://www.ejemplo.com">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Título de la página">
+    <meta name="twitter:description" content="Descripción para Twitter">
+    <meta name="twitter:image" content="assets/images/preview.jpg">
+</head>
+<body>
+    <!--Encabezado de la pagina-->
+    <header class="site-header">
+        <div class="container">
+            <a href="/" class="logo" aria-label="Ir al Inicio">MiSitio</a>
+            <!--me llevan a otra pagina, tiene enlaces a otras paginas, sirve pa menus-->
+            <nav class="main-nav" aria-label="Navegacion Principal">
+                <ul>
+                    <li><a href="#Inicio">Inicio</a></li>
+                    <li><a href="#Nosotros">Nosotros</a></li>
+                    <li><a href="#Servicios">Servicios</a></li>
+                    <li><a href="#Blog">Blog</a></li>
+                    <li><a href="#Contacto">Contactos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!--Contenido Principal-->
+
+    <main>
+
+    <!--seccion de bienvenida-->
+    <section id="Inicio" class="hero">
+        <article class="container">
+            
+        <h1>Bienvenido al curso de Programacion</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            A numquam molestias sed quam non consequuntur voluptates quod consequatur.
+            Consectetur dolor officiis ipsum ipsa dicta quos nisi, iste harum sequi quibusdam.
+        </p>
+
+        <a href="servicios" class="btn">Ver Servicios</a>
+
+        </article>
+    </section>
+
+    <!--Seccion Nosotros-->
+
+    <section id="Nosotros" class="about">
+        <article class="container">
+            <header>
+                <h2>Sobre Nosotros</h2>
+            </header>
+            <p>
+                Aqui se presenta informacion corporativa sobre la empresa o marxa blabalbla
+            </p>
+        </article>
+    </section>
+
+    <!--Seccion de servicios-->
+
+    <section id="Sevicios" class="services">
+        <article class="container">
+            <header>
+                <h2>Servicios</h2>
+            </header>
+           <div class="services-grid">
+                <article class="services-card">
+                    <h3>Desarrolo web</h3>
+                    <p>Creacion de sitios web modernos, responsivos y escalables</p>
+                </article>
+                <article class="services-card">
+                    <h3>Diseño UI/UX</h3>
+                    <p>Diseño centrado en la experencia de usuario</p>
+                </article>
+                <article class="services-card">
+                    <h3>Soporte tecnico</h3>
+                    <p>Mantenimiento y mejora continua de platformas digitales</p>
+                </article>
+           </div>
+        </article>
+    </section>
+
+    <!--Seccion de blog-->
+    <section id="Blog" class="blog">
+        <div class="container">
+            <header>
+                <h2>Seccion de Blog</h2>
+            </header>
+            <article class="post">
+                <h3>Como estructurar un sitio de manera profesional</h3>
+                <p>
+                    Una buena estructura HTML mejora la accesibilidad,
+                    el SEO y el mantenimiento del proyecto.
+                </p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article class="post">
+                <h3>Buenas Practicas de HTML5</h3>
+                <p>
+                    el uso de etiquetas semanticas facilita el trabajo en equipo.
+                </p>
+                <a href="#">Leer más</a>
+            </article>
+        </div>
+    </section>
+
+    <aside class="sidebar">
+        <div class="container">
+            <h2>Informacion Complementaria</h2>
+            <p>
+                este espacio puede utilizarse para anuncios,
+                enlaces relacionados, categorias, reursos o
+                contenidos secundarios.
+            </p>
+        </div>
+    </aside>
+
+    <!--Contactos-->
+    <section id="Contactos" class="contact">
+        <div class="container">
+
+            <header>
+                <h2>Contacto</h2>
+            </header>
+
+            <form action="#" method="post">
+
+                <div>
+                    <label for="name">Nombre</label>
+                    <input type="text" name="nme" id="name" required>
+                </div>
+
+                <div>
+                    <label for="name">Correo Electronico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div>
+                    <label for="name">Mensaje</label>
+                    <textarea name="message" id="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+
+            
+
+        </div>
+    </section>
+
+    </main>
+
+    <!--Pie de Pagina-->
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 UCR. Todos los derechos reservados</p>
+            <nav aria-label="Enlaces legales">
+                <ul>
+                    <li><a href="#">Politicas de Privacidad</a></li>
+                    <li><a href="#">Terminos y Condiciones</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
